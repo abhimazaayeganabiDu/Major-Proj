@@ -1,6 +1,6 @@
-# Leetlab
+# Codelet
 
-Leetlab is a full-stack, LeetCode-style competitive coding platform where users can register, browse coding problems, write and execute code against test cases, track their submission history, and organize problems into custom playlists.
+Codelet is a full-stack, LeetCode-style competitive coding platform where users can register, browse coding problems, write and execute code against test cases, track their submission history, and organize problems into custom playlists.
 
 ## Features
 
